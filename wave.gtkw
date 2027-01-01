@@ -1,0 +1,70 @@
+[*]
+[*] GTKWave Analyzer v3.3.125 (w)1999-2025 BSI
+[*] Signaux predefinis pour riscv_mini_core (FSM 5 cycles, sans pipeline)
+[*]
+[dumpfile] "build/wave.vcd"
+[savefile] "wave.gtkw"
+[timestart] 0
+[size] 1500 900
+[treeopen] tb_riscv_mini.
+[treeopen] tb_riscv_mini.dut.
+[sst_width] 280
+[signals_width] 240
+[sst_expanded] 1
+@28
+tb_riscv_mini.clk
+tb_riscv_mini.rst_n
+@22
+tb_riscv_mini.stage[2:0]
+@28
+tb_riscv_mini.halted
+@22
+tb_riscv_mini.inst_count[31:0]
+tb_riscv_mini.pc[31:0]
+tb_riscv_mini.instr[31:0]
+@200
+-Decode
+@22
+tb_riscv_mini.dut.dec_opcode[6:0]
+tb_riscv_mini.dut.dec_funct3[3:0]
+tb_riscv_mini.dut.dec_rs1[4:0]
+tb_riscv_mini.dut.dec_rs2[4:0]
+tb_riscv_mini.dut.dec_rd[4:0]
+tb_riscv_mini.dut.dec_imm_i[31:0]
+tb_riscv_mini.dut.dec_rs1_val[31:0]
+tb_riscv_mini.dut.dec_rs2_val[31:0]
+@200
+-Execute
+@22
+tb_riscv_mini.dut.id_ex_rs1_val[31:0]
+tb_riscv_mini.dut.id_ex_rs2_val[31:0]
+tb_riscv_mini.alu_result[31:0]
+@28
+tb_riscv_mini.branch_taken
+@22
+tb_riscv_mini.dut.exe_next_pc[31:0]
+@200
+-Memory / WB
+@22
+tb_riscv_mini.mem_addr[31:0]
+tb_riscv_mini.dut.mem_load_data[31:0]
+@28
+tb_riscv_mini.reg_we
+@22
+tb_riscv_mini.rd[4:0]
+tb_riscv_mini.reg_wdata[31:0]
+@200
+-MMIO
+@28
+tb_riscv_mini.uart_valid
+@22
+tb_riscv_mini.uart_data[7:0]
+
+@200
+-GPIO (MMIO)
+@22
+tb_riscv_mini.gpio_out[31:0]
+tb_riscv_mini.gpio_in[31:0]
+tb_riscv_mini.exit_code[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

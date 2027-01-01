@@ -1,0 +1,7 @@
+# Artefacts de compilation / simulation
+build/
+
+# Fichiers éditeur / OS
+*.swp
+*~
+.DS_Store
